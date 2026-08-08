@@ -1,0 +1,25 @@
+# Environment Variables
+.env
+.env.local
+
+# Python/Backend
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.pytest_cache/
+vectorstore/
+temp/
+
+# Node/Frontend
+node_modules/
+dist/
+build/
+.npm/
+
+# IDE/System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

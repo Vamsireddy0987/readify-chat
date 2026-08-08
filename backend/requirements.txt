@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+langchain
+langchain-google-genai
+langchain-community
+faiss-cpu
+pypdf
+sentence-transformers
+python-multipart
+python-dotenv
